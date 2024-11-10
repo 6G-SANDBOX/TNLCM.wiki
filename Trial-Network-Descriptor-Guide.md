@@ -1,4 +1,4 @@
-## :page_facing_up: Trial Network Descriptor Schema
+# :page_facing_up: Trial Network Descriptor Schema
 
 > [!WARNING]
 > The format of Trial Network Descriptors has not been finalized and is expected to change in the future.
@@ -22,3 +22,5 @@ This repository contains a variety of [descriptors](../tn_template_lib/). Access
 
 - [`08_descriptor.yaml`](../tn_template_lib/08_descriptor.yaml) - **should work on all platforms**. First end-to-end trial network.
 - [`referente_tn.yaml`](../tn_template_lib/reference_tn.yaml) - **should work on all platforms**. Reference trial network defined in WP5.
+
+# How to create trial network descriptor

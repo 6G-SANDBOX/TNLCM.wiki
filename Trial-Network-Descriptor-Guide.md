@@ -22,5 +22,3 @@ This repository contains a variety of [descriptors](https://github.com/6G-SANDBO
 
 - [`07_descriptor.yaml`](https://github.com/6G-SANDBOX/TNLCM/blob/main/tn_template_lib/07_descriptor.yaml) - **should work on all platforms**. First end-to-end trial network.
 - [`referente_tn.yaml`](https://github.com/6G-SANDBOX/TNLCM/blob/main/tn_template_lib/reference_tn.yaml) - **should work on all platforms**. Reference trial network defined in WP5.
-
-# How to create trial network descriptor

@@ -1,4 +1,4 @@
-Trial Network Lifecycle Manager (TNLCM) is a tool designed to manage the life cycle of trial networks. Developed in Python, it automates the creation, deployment, and management of temporary or test networks, streamlining the process of experimentation and validation in network development projects.
+Trial Network Lifecycle Manager (TNLCM) is a tool designed to manage the lifecycle of trial networks. Developed in Python, it automates the creation, deployment, and management of temporary or test networks, streamlining the process of experimentation and validation in network development projects.
 
 # :open_file_folder: Project Structure
 

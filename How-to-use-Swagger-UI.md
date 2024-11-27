@@ -1,18 +1,14 @@
 The API set forth in the TNLCM is as follows:
 
-![api](https://github.com/user-attachments/assets/aaf1442e-41b0-4b85-b9cc-0a70616e2528)
+![api](https://github.com/user-attachments/assets/15403e29-6191-44cb-84a4-f9ef56fcb3d1)
 
-If it is the first time using the API it is necessary to create a user. A verification code is required, so it is necessary to enter a **valid email address** that can be accessed:
+If it is the first time using the API it is necessary to create a user:
 
-![requestVerificationToken](https://github.com/user-attachments/assets/d9538be2-10b8-44f1-a522-c6915a3ef34f)
+![register](https://github.com/user-attachments/assets/b6f22ae7-3dd9-4364-a129-fa6f4ab3c8cb)
 
-Once the registration code is obtained in the email, proceed to the user registration using the email and the code previously employed:
+Once the user has been created or if it has been previously created, add the user and its password in the Basic Authorization section of the **Authorize** box:
 
-![registerUser](https://github.com/user-attachments/assets/18c2c84a-05e9-4ee0-9559-d6a6ab49eaaa)
-
-Once the user has been created or if it has been previously created, add the user and its password in the green **Authorize** box:
-
-![addUser](https://github.com/user-attachments/assets/9cd96c03-7358-4fe1-9a2e-27b727259d7c)
+![basic_authorization](https://github.com/user-attachments/assets/bef270ca-6f7a-422f-8aab-0192255b33b3)
 
 Once the user has been added, an access token and its refresh token can be generated. This access token has a duration of one day (can be modified):
 

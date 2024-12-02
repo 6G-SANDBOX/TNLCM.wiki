@@ -34,5 +34,5 @@ TNLCM/                       // main folder.
 ├─ app.py                    // main file that starts TNLCM.
 ├─ CHANGELOG.md              // file containing the changes made in each release.
 ├─ docker-compose.yaml       // file for create database.
-└─ requirements.txt          // file containing the libraries and their versions.
+└─ pyproyect.toml            // file containing the libraries and their versions.
 ```

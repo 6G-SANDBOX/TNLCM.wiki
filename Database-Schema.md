@@ -29,7 +29,9 @@ TNLCM database, created with MongoDB, consists of several collections that store
 | `deployment_site`                   | string   | Deployment site of trial network           |
 | `input`                             | dict     | YAML files per entity-name sent to Jenkins |
 | `output`                            | dict     | JSON received by Jenkins per entity-name   |
+| `github_6g_library_https_url`       | string   | 6G-Library github https url                |
 | `github_6g_library_commit_id`       | string   | 6G-Library commit ID                       |
+| `github_6g_sandbox_sites_https_url` | string   | 6G-Sandbox-Sites github https url          |
 | `github_6g_sandbox_sites_commit_id` | string   | 6G-Sandbox-Sites commit ID                 |
 
 ## Collection `user`

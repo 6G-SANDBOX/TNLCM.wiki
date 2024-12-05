@@ -1,6 +1,6 @@
 The API set forth in the TNLCM is as follows:
 
-![api](https://github.com/user-attachments/assets/15403e29-6191-44cb-84a4-f9ef56fcb3d1)
+![api](https://github.com/user-attachments/assets/f81d88ea-03ee-4500-bb88-3e65ce087a1d)
 
 If it is the first time using the API it is necessary to create a user:
 

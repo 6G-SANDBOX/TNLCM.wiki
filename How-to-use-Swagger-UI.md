@@ -56,9 +56,16 @@ Fill in the following fields:
 - `github_6g_sandbox_sites_reference_value`: value corresponding to the type specified in the `github_6g_sandbox_sites_reference_type` field.
 - `descriptor`: descriptor file containing the definition of the trial network. To create a descriptor file, refer to the [Trial Network Descriptor Guide](https://github.com/6G-SANDBOX/TNLCM/wiki/Trial-Network-Descriptor-Guide) section.
 
-# Deploy trial network
+# Deploy Trial Network
 
-Una vez hecho el login en TNLCM
+Once logged into TNLCM and the trial network has been created, access the PUT request of the `trial-network` namespace:
+
+![putPetition](https://github.com/user-attachments/assets/17a1c6cb-1488-4f74-8560-484ec50d9223)
+
+Fill in the following fields:
+
+- `jenkins_deploy_pipeline`: if nothing is specified, a pipeline will be created inside the TNLCM folder in Jenkins with the name `TN_DEPLOY_<tn_id>`. If specified, it will be checked if it exists in Jenkins and that there is nothing queued to execute.
+- `tn_id`: the identifier of the trial network received in the [POST request](#create-trial-network).
 
 # Destroy trial network
 

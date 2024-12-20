@@ -1,3 +1,5 @@
+# Login
+
 The API set forth in the TNLCM is as follows:
 
 ![api](https://github.com/user-attachments/assets/f81d88ea-03ee-4500-bb88-3e65ce087a1d)
@@ -37,3 +39,29 @@ If the access token expires, it can be refreshed by using the refresh token. The
 ![updateAccessToken](https://github.com/user-attachments/assets/53c932bb-929b-4006-b87e-65db978964de)
 
 When the request is made, it will return another access token that will need to be put back into the green **Authorize** box.
+
+# Create Trial Network
+
+Once logged into TNLCM, access the POST request of the `trial-network` namespace:
+
+![postPetition](https://github.com/user-attachments/assets/ab7faada-fa0f-4865-9203-da28f61ad105)
+
+Fill in the following fields:
+
+- `tn_id`: must start with a character and be at least 4 characters long. This field can be left blank, in which case a random value will be generated.
+- `deployment_site`: must be one of the sites available in the [6G-Sandbox-Sites](https://github.com/6G-SANDBOX/6G-Sandbox-Sites) repository.
+- `github_6g_library_reference_type`: you can specify a branch, tag, or commit of the 6G-Library repository.
+- `github_6g_library_reference_value`: value corresponding to the type specified in the `github_6g_library_reference_type` field.
+- `github_6g_sandbox_sites_reference_type`: you can specify a branch, tag, or commit of the 6G-Sandbox-Sites repository.
+- `github_6g_sandbox_sites_reference_value`: value corresponding to the type specified in the `github_6g_sandbox_sites_reference_type` field.
+- `descriptor`: descriptor file containing the definition of the trial network. To create a descriptor file, refer to the [Trial Network Descriptor Guide](https://github.com/6G-SANDBOX/TNLCM/wiki/Trial-Network-Descriptor-Guide) section.
+
+# Deploy trial network
+
+Una vez hecho el login en TNLCM
+
+# Destroy trial network
+
+Una vez hecho el login en TNLCM
+
+# Purge trial network

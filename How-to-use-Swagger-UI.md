@@ -42,9 +42,9 @@ When the request is made, it will return another access token that will need to 
 
 # Create Trial Network
 
-Once logged into TNLCM, access the POST request of the `trial-network` namespace:
+Once logged into TNLCM, execute the POST request of the `trial-network` namespace:
 
-![postPetition](https://github.com/user-attachments/assets/ab7faada-fa0f-4865-9203-da28f61ad105)
+![postRequest](https://github.com/user-attachments/assets/c09f364e-86c1-44d1-aba0-2aeef0b50ac2)
 
 Fill in the following fields:
 
@@ -58,9 +58,9 @@ Fill in the following fields:
 
 # Deploy Trial Network
 
-Once logged into TNLCM and the trial network has been created, access the PUT request of the `trial-network` namespace:
+Once logged into TNLCM and the trial network has been created, execute the PUT request of the `trial-network` namespace:
 
-![putPetition](https://github.com/user-attachments/assets/17a1c6cb-1488-4f74-8560-484ec50d9223)
+![putRequest](https://github.com/user-attachments/assets/4c5fa9b5-06c0-4879-b079-b58b285ab71a)
 
 Fill in the following fields:
 
@@ -69,6 +69,21 @@ Fill in the following fields:
 
 # Destroy trial network
 
-Una vez hecho el login en TNLCM
+Once logged into TNLCM, the trial network has been created and the trial network has been deployed, execute the DELETE request to destroy a trial network:
+
+![destroyDeleteRequest](https://github.com/user-attachments/assets/6c5a7945-17d8-4b92-a80d-6c64ce4036bc)
+
+Fill in the following fields:
+
+- `jenkins_destroy_pipeline`: if nothing is specified, a pipeline will be created inside TNLCM folder in Jenkins with the name TN_DESTROY_<tn_id>. If specified, it will be checked if it exists in Jenkins and that there is nothing queued to execute.
+- `tn_id`: the identifier of the trial network received in the [POST request](#create-trial-network).
 
 # Purge trial network
+
+Once logged into TNLCM, the trial network has been created, deployed and destroyed, execute the DELETE request to purge a trial network:
+
+![purgeDeleteRequest](https://github.com/user-attachments/assets/d2bbeec1-7866-49aa-a186-c2ffd00e8d20)
+
+Fill in the following fields:
+
+- `tn_id`: the identifier of the trial network received in the [POST request](#create-trial-network).

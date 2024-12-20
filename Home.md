@@ -1,5 +1,14 @@
 Trial Network Lifecycle Manager (TNLCM) is a tool designed to manage the lifecycle of trial networks. Developed in Python, it automates the creation, deployment, and management of temporary or test networks, streamlining the process of experimentation and validation in network development projects.
 
+# :book: Contents
+
+- [Database Schema](https://github.com/6G-SANDBOX/TNLCM/wiki/Database-Schema)
+- [How to deploy 6G-SANDBOX TOOLKIT in OpenNebula](https://github.com/6G-SANDBOX/TNLCM/wiki/How-to-deploy-6G%E2%80%90SANDBOX-TOOLKIT-in-OpenNebula)
+- [How to use Mongo-Express](https://github.com/6G-SANDBOX/TNLCM/wiki/How-to-use-Mongo%E2%80%90Express)
+- [How to use Swagger UI](https://github.com/6G-SANDBOX/TNLCM/wiki/How-to-use-Swagger-UI)
+- [Trial Network Descriptor Guide](https://github.com/6G-SANDBOX/TNLCM/wiki/Trial-Network-Descriptor-Guide)
+- [Workflow](https://github.com/6G-SANDBOX/TNLCM/wiki/Workflow)
+
 # :open_file_folder: Project Structure
 
 ```
@@ -35,12 +44,3 @@ TNLCM/                       // main folder.
 ├─ docker-compose.yaml       // file for create database.
 └─ pyproyect.toml            // file containing the libraries and their versions.
 ```
-
-# Contents
-
-- [Database Schema](https://github.com/6G-SANDBOX/TNLCM/wiki/Database-Schema)
-- [How to deploy 6G-SANDBOX TOOLKIT in OpenNebula](https://github.com/6G-SANDBOX/TNLCM/wiki/How-to-deploy-6G%E2%80%90SANDBOX-TOOLKIT-in-OpenNebula)
-- [How to use Mongo-Express](https://github.com/6G-SANDBOX/TNLCM/wiki/How-to-use-Mongo%E2%80%90Express)
-- [How to use Swagger UI](https://github.com/6G-SANDBOX/TNLCM/wiki/How-to-use-Swagger-UI)
-- [Trial Network Descriptor Guide](https://github.com/6G-SANDBOX/TNLCM/wiki/Trial-Network-Descriptor-Guide)
-- [Workflow](https://github.com/6G-SANDBOX/TNLCM/wiki/Workflow)

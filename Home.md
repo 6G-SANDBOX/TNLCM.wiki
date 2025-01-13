@@ -27,14 +27,14 @@ TNLCM/                       // main folder.
 │  ├─ models/                // folder that contains the database models.
 │  ├─ repository/            // folder that handler the connection to any repository.
 │  ├─ routes/                // folder that handler the API that is exposed.
-│  ├─ sixg_library/          // folder that handler the connection to the 6G-Library repository.
-│  ├─ sixg_sandbox_sites/    // folder that handler the connection to the 6G-Sandbox-Sites repository.
+│  ├─ library/               // folder that handler the connection to the Library repository.
+│  ├─ sites/                 // folder that handler the connection to the Sites repository.
 │  └─ utils/                 // folder that handler data conversions and storage in YAML, Markdown and JSON formats.
 ├─ docker/                   // folder containing Docker-related configuration and setup files.
 ├─ docs/                     // folder where all documentation is stored.
 ├─ scripts/                  // folder contains scripts for automated deployments.
-│  ├─ deploy_vm.sh           // file to deploy TNLCM with its dependencies on a vm.
-│  └─ deploy_docker.sh       // file to deploy TNLCM in docker with its dependencies.
+│  ├─ installer.sh           // file to deploy TNLCM with its dependencies on a vm.
+│  └─ docker_installer.sh    // file to deploy TNLCM in docker with its dependencies.
 ├─ tn_template_lib/          // folder that trial network descriptors templates are stored.
 ├─ .dockerignore             // file specifying which files and directories to ignore in the Docker build context.
 ├─ .env.template             // file that contains placeholder environment variables for configuring the application.

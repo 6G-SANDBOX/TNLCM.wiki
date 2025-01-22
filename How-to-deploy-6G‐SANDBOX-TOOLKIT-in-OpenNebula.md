@@ -1,6 +1,6 @@
 A service has been implemented in OpenNebula that deploys the complete toolkit: MinIO, Jenkins, and TNLCM.
 
-# Adding the 6G-SANDBOX Marketplace
+## Adding the 6G-SANDBOX Marketplace
 
 You must add the project's [6G-SANDBOX Marketplace](https://marketplace.mobilesandbox.cloud:9443/) to OpenNebula's Sunstone.
 
@@ -18,7 +18,7 @@ To do this, follow these steps:
 
 Once the marketplace has been added, wait for the apps to become available. By default, this process usually takes 600 seconds.
 
-# Importing the Toolkit
+## Importing the Toolkit
 
 After the apps are available, search for the one named `6G-Sandbox Toolkit` of type `SERVICE`.
 
@@ -26,11 +26,11 @@ After the apps are available, search for the one named `6G-Sandbox Toolkit` of t
 2. Import it into the desired datastore.
 3. Wait until the images are fully available.
 
-# Instantiating the Service
+## Instantiating the Service
 
 Once the service is ready, instantiate it by filling in the required fields.
 
-# Configuring Jenkins for Trial Networks Deployment
+## Configuring Jenkins for Trial Networks Deployment
 
 The Jenkins virtual machine generates an SSH key that needs to be added to the OpenNebula user responsible for deploying trial networks. To obtain this SSH key:
 

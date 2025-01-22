@@ -75,7 +75,7 @@ Once logged into TNLCM, the trial network has been created and the trial network
 
 Fill in the following fields:
 
-- `jenkins_destroy_pipeline`: if nothing is specified, a pipeline will be created inside TNLCM folder in Jenkins with the name TN_DESTROY_<tn_id>. If specified, it will be checked if it exists in Jenkins and that there is nothing queued to execute.
+- `jenkins_destroy_pipeline`: if nothing is specified, a pipeline will be created inside TNLCM folder in Jenkins with the name `TN_DESTROY_<tn_id>`. If specified, it will be checked if it exists in Jenkins and that there is nothing queued to execute.
 - `tn_id`: the identifier of the trial network received in the [POST request](#create-trial-network).
 
 # Purge trial network

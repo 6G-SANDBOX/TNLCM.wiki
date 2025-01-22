@@ -1,4 +1,4 @@
-# :page_facing_up: Trial Network Descriptor Schema
+## :page_facing_up: Trial Network Descriptor Schema
 
 > [!WARNING]
 > The format of Trial Network Descriptors has not been finalized and is expected to change in the future.

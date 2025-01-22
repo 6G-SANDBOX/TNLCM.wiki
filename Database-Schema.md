@@ -1,8 +1,8 @@
 TNLCM database, created with MongoDB, consists of several collections that store important information about `resource manager`, `trial network`, `user`, and `verification token`. Below is a description of each collection, along with a graphical representation using SQL syntax created with [dbdiagram.io](https://dbdiagram.io/).
 
-# Collections
+## Collections
 
-## Collection `resource_manager`
+### Collection `resource_manager`
 
 | Field       | Type    | Description                                       |
 | ----------- | ------- | ------------------------------------------------- |
@@ -11,7 +11,7 @@ TNLCM database, created with MongoDB, consists of several collections that store
 | `quantity`  | integer | Amount of component available                     |
 | `ttl`       | float   | Time the component can be used in a trial network |
 
-## Collection `trial_network`
+### Collection `trial_network`
 
 | Field                               | Type     | Description                                |
 | ----------------------------------- | -------- | ------------------------------------------ |
@@ -34,7 +34,7 @@ TNLCM database, created with MongoDB, consists of several collections that store
 | `sites_https_url`                   | string   | Sites github https url                     |
 | `sites_commit_id`                   | string   | Sites commit ID                            |
 
-## Collection `user`
+### Collection `user`
 
 | Field      | Type   | Description                   |
 | ---------- | ------ | ----------------------------- |
@@ -44,7 +44,7 @@ TNLCM database, created with MongoDB, consists of several collections that store
 | `role`     | string | User's role                   |
 | `org`      | string | User's organization           |
 
-## Collection `verification_token`
+### Collection `verification_token`
 
 | Field                | Type   | Description                             |
 | -------------------- | ------ | --------------------------------------- |
@@ -52,12 +52,12 @@ TNLCM database, created with MongoDB, consists of several collections that store
 | `verification_token` | string | Verification token for the account      |
 | `creation_date`      | date   | Creation date of the verification token |
 
-# Relationships
+## Relationships
 
 - `resource_manager.tn_id > trial_network.tn_id` // resource_manager references trial_network
 - `trial_network.user_created > user.username` // A user can have multiple trial_networks (one-to-many)
 - `verification_token.new_account_email - user.email` // One-to-one relationship between verification_token and user
 
-# Model
+## Model
 
 ![TNLCM_DATABASE_MODEL](https://github.com/user-attachments/assets/8e17cedd-4a4f-4bcd-941d-9cfa076cbb07)

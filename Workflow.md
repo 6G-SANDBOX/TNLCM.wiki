@@ -1,12 +1,12 @@
-# :mag: Overview of TNLCM and 6G-Library implementation
+## Overview of TNLCM and 6G-Library implementation
 
 ![TNLCM_6GLIBRARY](https://github.com/user-attachments/assets/7b006c84-38a3-4017-8de9-bdc03d819557)
 
-# :arrows_counterclockwise: State Machine
+## State Machine
 
 TNLCM is a **state machine** that allows the automation of component deployment. <span style="color: green;">Green</span> indicates what is implemented and <span style="color: red;">red</span> indicates what is in the process of implementation.
 
-## States
+### States
 
 - **Validated**: trial network descriptor created is checked to see if it can be deployed. 6G-Library is used to validate it
 - **Activated**: trial network has been deployed in OpenNebula
@@ -15,7 +15,7 @@ TNLCM is a **state machine** that allows the automation of component deployment.
 - **Destroyed**: trial network deployment in OpenNebula is removed, but its content is kept in the database and locally
 - **Purge**: the trial network and the callbacks are removed from the database as well as its local content
 
-## Transitions
+### Transitions
 
 - Initial state &rarr; Validated: trial network descriptor validated and ready for deploy
 - Validated &rarr; Activated: trial network deployed and ready for use

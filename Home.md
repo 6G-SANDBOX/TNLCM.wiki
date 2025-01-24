@@ -1,4 +1,4 @@
-Trial Network Lifecycle Manager (TNLCM) is a tool designed to manage the lifecycle of trial networks. Developed in Python, it automates the creation, deployment, and management of temporary or test networks, streamlining the process of experimentation and validation in network development projects.
+Trial Network Lifecycle Manager (TNLCM) is a tool designed to manage the lifecycle of trial networks. Developed in Python, it automates the creation, deployment and management of temporary or test networks, streamlining the process of experimentation and validation in network development projects.
 
 ## Table of Contents
 
@@ -33,8 +33,6 @@ TNLCM/                       // main folder.
 ├─ docker/                   // folder containing Docker-related configuration and setup files.
 ├─ docs/                     // folder where all documentation is stored.
 ├─ scripts/                  // folder contains scripts for automated deployments.
-│  ├─ installer.sh           // file to deploy TNLCM with its dependencies on a vm.
-│  └─ docker_installer.sh    // file to deploy TNLCM in docker with its dependencies.
 ├─ tn_template_lib/          // folder that trial network descriptors templates are stored.
 ├─ .dockerignore             // file specifying which files and directories to ignore in the Docker build context.
 ├─ .env.template             // file that contains placeholder environment variables for configuring the application.
@@ -42,5 +40,6 @@ TNLCM/                       // main folder.
 ├─ app.py                    // main file that starts TNLCM.
 ├─ CHANGELOG.md              // file containing the changes made in each release.
 ├─ docker-compose.yaml       // file for create database.
-└─ pyproyect.toml            // file containing the libraries and their versions.
+├─ pyproyect.toml            // file containing the libraries and their versions.
+└─ uv.lock
 ```
